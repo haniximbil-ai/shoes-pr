@@ -1,0 +1,55 @@
+*{
+padding: 0;
+margin: o;
+}
+body{
+background-color: rgb(196,238, 246,100);
+
+
+}
+.Header{
+display: flex;
+margin-top: 30px;
+margin-left: 20px;
+
+}
+.Header img{
+width: 150px;
+
+
+}
+.Header ul{
+display: flex;
+font-size: 2em;
+gap: 70px;
+list-style: none ;
+text-decoration: none;
+
+}
+
+
+
+
+/* hero-left */
+.left{
+font-size: 1em;
+font-weight: 0.6em;
+padding-top: 20px;
+
+
+
+}
+.img{
+position: absolute;
+right: 50PX;
+top: 160PX;
+
+}
+/* CENTER */
+.CENTER{
+display: flex;
+padding-top: 150px;
+
+
+}
+
